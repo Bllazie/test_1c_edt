@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6010365c-d763-418b-8f27-19c39e4db0f6">
+  <producedTypes>
+    <objectType typeId="17b63605-2b43-4d46-894c-0526b66ab25c" valueTypeId="1cc5a38b-84c5-49b9-aeb5-36378d2f605a"/>
+    <refType typeId="9f794ff9-cfd9-4e8d-b1d9-6298254cb7a7" valueTypeId="146d53a7-05cc-435e-8dd9-dc979f6e3f8c"/>
+    <selectionType typeId="da8a5e3e-92ab-4d9f-926a-1ff5f2f2ee01" valueTypeId="af1311e8-9199-42b4-9c4f-fe5a758b7e3a"/>
+    <listType typeId="2d62204f-920a-4a64-ac90-ece8b28cd7fc" valueTypeId="f1a32c25-a4b8-4202-9450-b6b2d3fe8a00"/>
+    <managerType typeId="ed566c03-139a-44fc-b1ac-d83588c60c86" valueTypeId="b7ffacfa-5077-473d-92ed-7453b584f397"/>
+  </producedTypes>
+  <name>КЛ_Тестовый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестовый (Лимиты долг)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КЛ_Тестовый.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.КЛ_Тестовый.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.КЛ_Тестовый.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="e266b876-1f64-4b6f-a106-8c64c25c6311">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="1dfda79c-36d6-47aa-9bd1-3386f0f9f5b2">
+    <producedTypes>
+      <objectType typeId="d812cc81-3a2b-4c75-a9be-c6806399ae46" valueTypeId="574bd0fb-8f74-4d47-8c53-0f0785e200c6"/>
+      <rowType typeId="4f3e63c5-8c3a-48d5-a130-e82f94f612e0" valueTypeId="debe5110-292b-4570-9f24-55e17b7496b8"/>
+    </producedTypes>
+    <name>Состав</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав</value>
+    </synonym>
+    <attributes uuid="bc0577cf-3e55-40d6-a7a3-7cb811712eb1">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="84805579-bd5f-424e-836e-23acf70fe096">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+  <forms uuid="254ef167-0915-482d-a926-e5983e731bb7">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

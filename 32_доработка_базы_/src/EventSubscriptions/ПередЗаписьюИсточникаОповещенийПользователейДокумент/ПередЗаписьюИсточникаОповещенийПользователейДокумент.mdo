@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0dabd460-1366-4589-adf7-85e5ebb26720">
+  <name>ПередЗаписьюИсточникаОповещенийПользователейДокумент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перед записью источника оповещений пользователей документ</value>
+  </synonym>
+  <source>
+    <types>DocumentObject</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ОповещенияПользователейОСобытиях.ПередЗаписьюИсточникаОповещенийПользователейДокумент</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fc88b969-0f48-4f0a-81d1-05ab0a8b1c16">
+  <name>ДобавлениеИзменениеДокументовКорректировкиЗадолженностиПоФинИнструментам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение документов корректировки задолженности</value>
+  </synonym>
+</mdclass:Role>

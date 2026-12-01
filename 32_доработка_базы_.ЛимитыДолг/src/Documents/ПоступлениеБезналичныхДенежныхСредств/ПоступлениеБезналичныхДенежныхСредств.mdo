@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bb1943b6-da4a-4afe-a139-46f83d2a71c9" extendedConfigurationObject="59afd471-d060-43ed-bc09-86b5b5a4a65b">
+  <producedTypes>
+    <objectType typeId="809df4b1-1430-4e71-a93a-93bee148b190" valueTypeId="96204f0b-7c41-4cb6-8efc-734614e5caa9"/>
+    <refType typeId="f75da0b5-e6f5-491d-9e6f-2bd2d234e07e" valueTypeId="07d62132-236c-4497-b75c-5e3e0381924f"/>
+    <selectionType typeId="861dad4d-a4ae-4153-8f7b-9e95a85be926" valueTypeId="1b202c94-7eba-4b4e-b19c-14198724437b"/>
+    <listType typeId="3f23c16d-d149-45c4-b9dd-1195fff84b60" valueTypeId="149d477f-c1fd-4733-b18d-46c75aebcdfc"/>
+    <managerType typeId="c60e96d9-96cf-4923-889a-58a686f201bf" valueTypeId="81b141e2-83a1-4049-b2da-0ba4a76bd938"/>
+  </producedTypes>
+  <name>ПоступлениеБезналичныхДенежныхСредств</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <registerRecords>AccumulationRegister.КЛ_РегНакопЛимитОстаток</registerRecords>
+  <attributes uuid="2ec16d59-3a98-4864-99c2-9674a0630ea4" extendedConfigurationObject="4cfa0580-6bac-486f-917f-8797ef66b8b5">
+    <name>БанковскийСчет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.БанковскиеСчетаОрганизаций</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="56845502-92df-4505-9cc0-54715e903308" extendedConfigurationObject="3cdd4b9a-84bd-40dd-9c93-5f545af396c1">
+    <name>СуммаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаНеотрицательная</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="78815fa4-ff64-46e4-a419-17cb814c470f" extendedConfigurationObject="1c5af67e-1520-46dd-aaa5-68c1760c0000">
+    <name>Контрагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="3f26cfa7-a8b4-46b9-a4b6-43510e45c716" extendedConfigurationObject="695599a1-51f5-4892-bf76-29f5b10aba4b">
+    <name>БанковскийСчетКонтрагента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.БанковскиеСчетаКонтрагентов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c671ebba-8b13-4e1d-bc8d-18813c3633fd" extendedConfigurationObject="aee671cc-5f58-44cc-b0d2-7aa0c28afdb0">
+  <producedTypes>
+    <objectType typeId="b2991325-adc1-4bfa-9563-27443fa8f77b" valueTypeId="fd8c8edb-978a-48f5-a9fe-b16d7c41ea24"/>
+    <refType typeId="234f69e4-2340-4b7c-b1de-7aab873436b0" valueTypeId="aba195aa-6632-4071-bc0d-81f4332ed070"/>
+    <selectionType typeId="958a3b01-edca-4e10-a585-f01fa577aee7" valueTypeId="eda6b5ef-5eab-4c5c-ae2c-053bccc9b6ae"/>
+    <listType typeId="338e248b-1a62-40c6-ac0b-0929133dfd85" valueTypeId="a175fb38-b8aa-40a5-b91a-5066c205852f"/>
+    <managerType typeId="0b21d633-afbc-4d3f-8689-16621ac9ec6a" valueTypeId="f8110217-3a0f-406d-8229-ae0d46ac1126"/>
+  </producedTypes>
+  <name>БанковскиеСчетаКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

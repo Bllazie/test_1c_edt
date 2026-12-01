@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49624cb6-bb5e-4503-805f-1c40b36f0be5">
+  <producedTypes>
+    <managerType typeId="e410577f-73d1-41ed-ae8e-4b96a409b3e5" valueTypeId="8fbb7ecc-4b97-4a37-b63d-16439e13de10"/>
+    <valueManagerType typeId="cd02c846-0282-4f50-9456-340e92824c92" valueTypeId="9303f691-58e4-4633-9086-70283d3c0a27"/>
+    <valueKeyType typeId="afc2dc79-f8d6-4595-8516-9184fac906b1" valueTypeId="da2c3f8c-46da-4c3a-a4a9-bf85dbef9fcb"/>
+  </producedTypes>
+  <name>ВыводитьТипЗапасовВСчетахФактурах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выводить тип запасов в счетах-фактурах</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

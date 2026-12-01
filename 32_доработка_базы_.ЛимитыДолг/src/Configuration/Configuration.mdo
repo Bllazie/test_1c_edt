@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="56ef9ef4-76dc-45e1-b578-8ffddb372cea">
+  <name>ЛимитыДолг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лимиты долг</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="bea6b464-0728-42d9-adbf-d81645b5e8df"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="052c6cd2-11e4-4834-a6b2-1e4bf2a4378e"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="ec64b169-61bb-49a0-9b93-7d15eab08169"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="d967c4e2-1157-49af-bb54-c6d947ac1770"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="8bdb3bd4-8315-462f-b317-14a7fcc38f7f"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="4af4c664-878e-4817-b59a-fd1f400e55c9"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="ffcc1e9c-f378-4033-bb4e-4a10b178293a"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>КЛ_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.КЛ_ОсновнаяРоль</defaultRoles>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
+  <languages uuid="814141a1-cca0-4d70-98a7-ec5c5f1052ba" extendedConfigurationObject="0663bf5b-bcba-4a40-a862-a0b3baa2d884">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.РасшЛимитыДолгКонтрагента</subsystems>
+  <styleItems>StyleItem.ЦветТекстаПроблема</styleItems>
+  <styleItems>StyleItem.ЦветФонаВыделения</styleItems>
+  <styleItems>StyleItem.ГиперссылкаЦвет</styleItems>
+  <styleItems>StyleItem.ИтогиФон</styleItems>
+  <commonPictures>CommonPicture.Набор</commonPictures>
+  <commonPictures>CommonPicture.Отчеты</commonPictures>
+  <commonPictures>CommonPicture.Наборы</commonPictures>
+  <commonPictures>CommonPicture.ЗаполнитьПоШаблону</commonPictures>
+  <commonPictures>CommonPicture.ЗаполнитьФорму</commonPictures>
+  <roles>Role.КЛ_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.КЛ_МодульРасчетаЛимита</commonModules>
+  <definedTypes>DefinedType.ДенежнаяСуммаЛюбогоЗнака</definedTypes>
+  <definedTypes>DefinedType.ДенежнаяСуммаНеотрицательная</definedTypes>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.СделкиСКлиентами</catalogs>
+  <catalogs>Catalog.Партнеры</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.СоглашенияСКлиентами</catalogs>
+  <catalogs>Catalog.ВидыСделокСКлиентами</catalogs>
+  <catalogs>Catalog.Кассы</catalogs>
+  <catalogs>Catalog.БанковскиеСчетаОрганизаций</catalogs>
+  <catalogs>Catalog.БанковскиеСчетаКонтрагентов</catalogs>
+  <catalogs>Catalog.КЛ_Тестовый</catalogs>
+  <catalogs>Catalog.КЛ_Компании</catalogs>
+  <catalogs>Catalog.КЛ_Контакты</catalogs>
+  <documents>Document.УстановитьЛимиты</documents>
+  <documents>Document.ПриходныйКассовыйОрдер</documents>
+  <documents>Document.ЗаказКлиента</documents>
+  <documents>Document.ПоступлениеБезналичныхДенежныхСредств</documents>
+  <documents>Document.ОперацияПоПлатежнойКарте</documents>
+  <documents>Document.КЛ_Документ1</documents>
+  <enums>Enum.СпособыДоставки</enums>
+  <enums>Enum.ТипыНалогообложенияНДС</enums>
+  <enums>Enum.СтатусыДействияВидовЦен</enums>
+  <informationRegisters>InformationRegister.КЛ_РегСведЛимиты</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.КЛ_РегНакопЛимитОстаток</accumulationRegisters>
+</mdclass:Configuration>

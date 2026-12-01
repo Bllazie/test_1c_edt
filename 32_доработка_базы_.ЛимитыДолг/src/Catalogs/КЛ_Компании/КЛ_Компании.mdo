@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47cea654-58fd-45ac-bab5-874c17e5cf6c">
+  <producedTypes>
+    <objectType typeId="36bd9def-9b49-490f-b07f-03e7d27962de" valueTypeId="1675167d-61e5-4674-9b5f-68315912b289"/>
+    <refType typeId="33d16092-58a5-4dcc-8a46-7af440051c4f" valueTypeId="0ff03718-b5ab-450d-b554-d1fc1c3fff6d"/>
+    <selectionType typeId="d999680d-dc94-4f23-a223-8aaa481747cf" valueTypeId="5213a84f-5ceb-45c3-8713-dff9170625ca"/>
+    <listType typeId="d62336bf-e3a8-4485-8acd-9b25ca96cac4" valueTypeId="e2175da2-aef4-43a7-bd2c-8c905f96dd07"/>
+    <managerType typeId="e616eeba-435e-4f12-a0f2-2e7973d378ca" valueTypeId="c495f99d-2395-4bb2-bda5-afa60059a7ce"/>
+  </producedTypes>
+  <name>КЛ_Компании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Компании (Лимиты долг)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КЛ_Компании.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.КЛ_Компании.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="54ab9f43-3c46-42e5-89bf-4f86c4b494e7">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>18</length>
+      </stringQualifiers>
+    </type>
+    <mask>+7 (999) 999-99-99</mask>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

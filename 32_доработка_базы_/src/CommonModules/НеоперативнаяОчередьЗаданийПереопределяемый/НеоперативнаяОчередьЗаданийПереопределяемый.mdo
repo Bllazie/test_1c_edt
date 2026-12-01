@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="90a0ed21-27a1-4b2a-966b-6b0bb9f32e39">
+  <name>НеоперативнаяОчередьЗаданийПереопределяемый</name>
+  <synonym>
+    <key>ru</key>
+    <value>Неоперативная очередь заданий переопределяемый</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

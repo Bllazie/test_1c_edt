@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="98522727-2011-4456-8028-8fd903da62d9" extendedConfigurationObject="e16b931a-86b3-413f-a330-7b6f835e2da7">
+  <producedTypes>
+    <objectType typeId="a97dd3e6-1804-487c-8287-f48b44ffa1d1" valueTypeId="0a448763-c810-4304-8392-1dea21ad5e13"/>
+    <refType typeId="5f8ab3ef-10ee-45cf-8b7a-fc6ddbebafcb" valueTypeId="6f313efe-e48d-4314-b63d-c823692f24a5"/>
+    <selectionType typeId="7f546aa3-ab48-4b0a-a5ea-388a2107b762" valueTypeId="d72501bd-8a11-48f2-b4ab-7de7ce00ddca"/>
+    <listType typeId="76bb2b29-7df7-4757-8e82-e5d19cce9e02" valueTypeId="92a0eb4e-68d2-4973-b4d2-de7020a32661"/>
+    <managerType typeId="2fd4c531-7d4d-431e-8146-a233513de5d4" valueTypeId="a22d169e-3c6e-4ea1-ba31-c28c133732c0"/>
+  </producedTypes>
+  <name>ПриходныйКассовыйОрдер</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <registerRecords>AccumulationRegister.КЛ_РегНакопЛимитОстаток</registerRecords>
+  <attributes uuid="ad709899-de48-48ba-bb75-8bd6551ee564" extendedConfigurationObject="74879381-405d-4ca8-bd24-cbeef3532a3d">
+    <name>СуммаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаНеотрицательная</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="101a6651-ff50-46b0-a384-ab428a1fa427" extendedConfigurationObject="e7a21d29-7818-4c85-9bc1-d078ebae5474">
+    <name>Контрагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="e65e07d6-def2-4f05-8658-a866ec691657" extendedConfigurationObject="8b794183-15ba-483d-9a37-2700ae3a4709">
+    <name>Касса</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Кассы</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Document>

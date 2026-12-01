@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0159db1b-4bb1-492c-bfa6-bda549a1ee13">
+  <name>РасшЛимитыДолгКонтрагента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лимиты и долг контрагента</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.УстановитьЛимиты</content>
+  <content>AccumulationRegister.КЛ_РегНакопЛимитОстаток</content>
+  <content>Catalog.КЛ_Тестовый</content>
+  <content>Catalog.КЛ_Компании</content>
+  <content>Catalog.КЛ_Контакты</content>
+</mdclass:Subsystem>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="feb5dd1e-8ce7-4559-93aa-5a2770375442">
+  <producedTypes>
+    <objectType typeId="0770aa10-8ff7-4b2b-b8e3-dad714e6c395" valueTypeId="e44f252b-d869-4011-9192-b5cf0430d1b4"/>
+    <refType typeId="dad2f550-5d1f-4b97-95ef-447e02e2f585" valueTypeId="b677ebcc-3f82-42e4-90be-efb942909022"/>
+    <selectionType typeId="ad45934c-3478-410f-b0ed-9bc2efbe63ea" valueTypeId="5ce2e99b-6b9e-4f25-adc9-2d500130f03d"/>
+    <listType typeId="dc8f3918-7127-46e6-84f5-db9fac8ea98b" valueTypeId="07fba317-ae1e-4ac6-9f22-04ae952564b2"/>
+    <managerType typeId="93468b7e-5268-4f48-9081-6ba9fbf7eb8e" valueTypeId="fa9369e5-704f-4ff7-a52a-2452cf63d0bb"/>
+  </producedTypes>
+  <name>КЛ_Документ1</name>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КЛ_Документ1.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <basedOn>Document.УстановитьЛимиты</basedOn>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="7784a3e8-117c-4ed6-9dc6-af199d748e21">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c4cebbdb-07a3-4406-8886-3f2c8ca36edc" extendedConfigurationObject="1ceef4a2-6b58-45a0-8a75-bb6e3004590f">
+  <producedTypes>
+    <objectType typeId="dd0b3b6b-7d5d-4614-b349-1680f5e315fc" valueTypeId="d3c6be7f-6ca6-4661-baf6-d8d7d4d4fa5b"/>
+    <refType typeId="2b07a9ae-a1da-4f85-9c21-a9c653a334b0" valueTypeId="7d0b1d70-1629-452a-80e6-837d3677213f"/>
+    <selectionType typeId="d8914818-90d5-4908-b068-8f29efa35072" valueTypeId="e8df6660-7d6d-49fc-8526-84527b02f960"/>
+    <listType typeId="ce8591d6-fba4-4386-bb7a-ad74f56192ed" valueTypeId="9935ed0d-64d3-4d4e-950c-030808b9e446"/>
+    <managerType typeId="cecf6580-b921-4d6b-bed9-795e4ce06f3e" valueTypeId="1c4a3a0d-9c9b-4775-b441-a92e27dce129"/>
+  </producedTypes>
+  <name>ЗаказКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <registerRecords>AccumulationRegister.КЛ_РегНакопЛимитОстаток</registerRecords>
+  <attributes uuid="07b986cd-d87d-433d-9771-26099e94cd47" extendedConfigurationObject="3d68151c-a9dd-450f-8139-3be6ac926f58">
+    <name>Контрагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="55fd15f3-a9ae-4478-9a64-fe0999c46406" extendedConfigurationObject="c52d49cc-c442-472e-9894-2b37fc9463d8">
+    <name>Сделка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СделкиСКлиентами</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6125ec60-d274-4fb0-b9a4-85b421b579ee" extendedConfigurationObject="09d5679e-99d4-4bae-a2be-ab43f7ffaaae">
+    <name>СуммаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаЛюбогоЗнака</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="4c5a9105-a9f8-487e-ba32-bc63ce13397c" extendedConfigurationObject="be5457cf-0707-477b-bd1d-257c85cd70d5">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

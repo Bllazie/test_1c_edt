@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a597cd8-5b46-483a-aa22-58fd198fea61">
+  <producedTypes>
+    <refType typeId="7206411a-fa1f-4c17-84a9-5a5cdb249b2e" valueTypeId="5d3d0700-7ef4-41d7-a4df-79b9c786e62b"/>
+    <listType typeId="46cf04ad-bcc7-4497-bc1a-5b96bfb77ee7" valueTypeId="3bca7095-6b79-4e1a-930b-a0d4ced96aac"/>
+    <managerType typeId="d441f685-9adf-4675-b316-29b06c150707" valueTypeId="f25ac6cb-f744-47f5-8b17-c2ddaf214efe"/>
+  </producedTypes>
+  <name>РежимыВыполненияЗаданийОчередей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режимы выполнения заданий очередей</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="954c9fb9-6e4f-42a6-8241-c8f0f0955d17">
+    <name>СразуПослеПроведения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сразу после проведения (оперативно)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a2cfdd4a-fd6d-4178-9a0a-c2182a688461">
+    <name>ПоРасписанию</name>
+    <synonym>
+      <key>ru</key>
+      <value>По расписанию (отложено)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a101632b-bbd3-4cd4-8221-42423381b35c">
+    <name>ПриЗакрытииМесяца</name>
+    <synonym>
+      <key>ru</key>
+      <value>При закрытии месяца</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

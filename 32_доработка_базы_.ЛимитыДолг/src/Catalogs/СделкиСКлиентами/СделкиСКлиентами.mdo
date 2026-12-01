@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="41d485a3-cde5-4933-b987-55a38504dd86" extendedConfigurationObject="63609956-4879-40b2-a6fa-d031906ce6c0">
+  <producedTypes>
+    <objectType typeId="fb7d36cd-0791-4834-b50c-b9729add98e9" valueTypeId="de7e151e-db65-4c39-bad1-bcc89f00743c"/>
+    <refType typeId="38a6715a-8c66-4b05-ad38-acf0687434ff" valueTypeId="709c990d-a06d-4d07-ae5f-30fae1bf4e23"/>
+    <selectionType typeId="2b833036-7d9e-42ca-b4f9-6540737d36db" valueTypeId="ec28a5c5-5332-4593-8ab4-ff40a534d733"/>
+    <listType typeId="e8ea8ce7-5099-4a1a-8f33-cf15874b7f98" valueTypeId="41507c07-9b33-4cad-9416-ed2f8c39b2fe"/>
+    <managerType typeId="01618d6d-2667-415a-849c-14f32eee96f9" valueTypeId="c62daf11-dbd7-41bf-a3bd-0c948825dabc"/>
+  </producedTypes>
+  <name>СделкиСКлиентами</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="809ee52a-2bfe-462d-9f93-2bf9ea5bb9ab" extendedConfigurationObject="53b0b770-069c-4459-91a9-8d2f1e1f742b">
+    <name>ПотенциальнаяСуммаПродажи</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаНеотрицательная</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="b561e7be-973f-4344-97a4-5ba1d097e18d" extendedConfigurationObject="2a0c92dc-8ecd-4d2e-a760-809ff4153223">
+    <name>ВидСделки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыСделокСКлиентами</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

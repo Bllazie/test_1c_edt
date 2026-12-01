@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f15e43a7-8af9-450c-9fba-13d9305f5584">
+  <name>ВыводитьТипЗапасовВСчетахФактурах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выводить тип запасов в счетах-фактурах</value>
+  </synonym>
+  <location>Constant.ВыводитьТипЗапасовВСчетахФактурах</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

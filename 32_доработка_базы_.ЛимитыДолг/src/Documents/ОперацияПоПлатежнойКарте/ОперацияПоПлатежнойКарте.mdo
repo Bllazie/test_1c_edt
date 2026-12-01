@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="49d59c60-56c3-4545-9286-aa477bf0d316" extendedConfigurationObject="157d7cf9-7e60-4b74-be70-949b478d9d07">
+  <producedTypes>
+    <objectType typeId="c5479836-60a2-487b-8985-416ae04ae3f0" valueTypeId="b03f3423-d2c6-4f4e-903f-44a6869de20a"/>
+    <refType typeId="6c0f3cbc-0d71-4253-82ab-d723ef34554a" valueTypeId="5b61bc7a-405a-4c86-9970-9c45af64f799"/>
+    <selectionType typeId="506cefee-118f-4505-ba6f-73200a207c10" valueTypeId="5d678366-197f-448f-b122-997baa4db897"/>
+    <listType typeId="9dfd7717-6157-4211-bd95-14301233aebc" valueTypeId="cb97e165-268b-4ee0-bed7-adc8f58996ae"/>
+    <managerType typeId="d19c709a-1549-4b68-87c4-78207ee4f41a" valueTypeId="622b2d36-6422-45e5-88a3-5b88be836546"/>
+  </producedTypes>
+  <name>ОперацияПоПлатежнойКарте</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <registerRecords>AccumulationRegister.КЛ_РегНакопЛимитОстаток</registerRecords>
+  <attributes uuid="5d947e2b-7184-478b-9b20-fe969cc98a6e" extendedConfigurationObject="d246f82c-4de0-46e8-acb3-0c17d376ba73">
+    <name>Контрагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="af809a1c-48cb-4f8f-a372-2feb56515fe4" extendedConfigurationObject="557ad4ee-e851-4cb7-9178-4bc0e4d515e8">
+    <name>СуммаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаНеотрицательная</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6ab3c7ac-188e-412d-b29d-4100be8adf05" extendedConfigurationObject="d1776595-d075-41c9-bff9-da1f951298dd">
+    <name>НомерПлатежнойКарты</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>22</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46cf6795-306b-4406-a175-477100e387b6">
+  <name>МенеджерРегистрацииРИБСОтборами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Менеджер регистрации для плана обмена &quot;СОтборами&quot;</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

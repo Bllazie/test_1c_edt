@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d354a91-51fd-4236-a379-840538efed7d">
+  <name>КЛ_МодульРасчетаЛимита</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модуль расчета лимита (Лимиты контрагента)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

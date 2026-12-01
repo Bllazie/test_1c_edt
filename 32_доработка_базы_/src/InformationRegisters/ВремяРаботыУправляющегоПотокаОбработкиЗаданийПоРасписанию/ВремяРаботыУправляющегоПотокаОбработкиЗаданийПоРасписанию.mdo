@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e254ebda-ec69-42a9-819d-5fe52e8f6612">
+  <producedTypes>
+    <selectionType typeId="2ac105bd-13c8-46dc-b340-346f91154b6f" valueTypeId="288a923e-832f-458b-8caf-19d70eef51bc"/>
+    <listType typeId="3cc28c8c-a213-4187-94ff-d7dc94a19476" valueTypeId="5f818836-c1f7-4654-bf01-a32f839e6673"/>
+    <managerType typeId="2a99e31b-ff67-488d-a215-96aeb6f42192" valueTypeId="34b49d32-3297-464f-98a4-2d9a0393bc44"/>
+    <recordSetType typeId="6c0ac706-8906-44e6-b0fb-3869e97451ab" valueTypeId="dc2f720b-4a76-4200-a706-20762f40a011"/>
+    <recordKeyType typeId="22b67dd0-4ec2-4a20-8504-8fa49c336735" valueTypeId="91ee3048-c19a-4cf7-afa6-c0aaab512659"/>
+    <recordType typeId="b86a68b6-c7b2-44b2-a6fb-f3d3f95eef68" valueTypeId="f96de165-839d-43e4-aa27-e6ef4a8dbea0"/>
+    <recordManagerType typeId="8b5567fa-9ac5-471c-baef-286520e300c1" valueTypeId="af28e866-a9ce-440e-b1bf-60641c7c8cbd"/>
+  </producedTypes>
+  <name>ВремяРаботыУправляющегоПотокаОбработкиЗаданийПоРасписанию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время работы управляющего потока обработки заданий по расписанию</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="2b68d4bc-0be1-43ce-bf94-984c8fbf7975">
+    <name>ВремяЗапуска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время запуска</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="995df77c-92e8-4d93-aa82-f93e80fd999c">
+    <name>ВремяЗавершения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время завершения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

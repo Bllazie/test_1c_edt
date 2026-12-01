@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31f70ff3-8046-4ace-adf1-2ff04d33ca16">
+  <producedTypes>
+    <selectionType typeId="1f076ff9-b7c8-400f-99f7-874b50481e4e" valueTypeId="78b453d0-1937-4ab2-b1b5-4d01b727206a"/>
+    <listType typeId="c00869e2-5b85-47c1-9a19-60ba85557c04" valueTypeId="927b91cb-233a-43c0-b0ba-d8347c77da37"/>
+    <managerType typeId="6a3c2ef0-826e-4592-b90b-293e840ef5fb" valueTypeId="e927322b-2a59-44d6-9b08-df03945dbaef"/>
+    <recordSetType typeId="67824281-4b3f-40d4-9e1b-4266962b3ce7" valueTypeId="2fd1010e-37ae-46a1-ab9c-e60f4b21872f"/>
+    <recordKeyType typeId="ec3a11ea-00b8-43ab-a57d-1f6f5cb04d62" valueTypeId="c4cec4a9-24b5-4380-9370-e9ef91e42372"/>
+    <recordType typeId="c75b2240-dc96-4a5e-8218-adbacd94e7d8" valueTypeId="5e364835-d59a-4658-8078-f9b0ecb8efc4"/>
+  </producedTypes>
+  <name>КЛ_РегНакопЛимитОстаток</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лимит остаток (Лимит контрагентов) </value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="c5e38774-9dbc-4b52-bb6b-9e46ce4b83a9">
+    <name>ЛимитОстаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лимит остаток</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="99e9cfb1-ca84-43e3-84a0-a0e04f4485c6">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

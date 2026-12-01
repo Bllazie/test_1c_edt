@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c31026b1-a319-49e0-9128-050d6b9f2eaa">
+  <producedTypes>
+    <objectType typeId="50f0a483-18d6-41ff-9319-827a9d36abfa" valueTypeId="8d57fd63-2210-4031-8dd4-bdc66959ee0e"/>
+    <refType typeId="25b932d1-1cc0-4133-8e13-450e69655dd2" valueTypeId="8c35893b-47eb-4ce7-b437-c7e4c4948d46"/>
+    <selectionType typeId="66af0e1c-d85f-4d87-b77a-7be810cb42ca" valueTypeId="69c5a764-2eda-43a4-a29d-3389ee57126c"/>
+    <listType typeId="c4faed22-7407-4c47-a04a-8afef1a3a5f5" valueTypeId="125f345d-eba7-42fe-a50c-b74ec6732837"/>
+    <managerType typeId="148b819d-98ec-464e-b912-d32a9084f30d" valueTypeId="ef82e46b-b72d-4ce0-bb21-5c402f7feae6"/>
+  </producedTypes>
+  <name>УстановитьЛимиты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установить лимиты (Лимит контрагентов)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УстановитьЛимиты.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.УстановитьЛимиты.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>InformationRegister.КЛ_РегСведЛимиты</registerRecords>
+  <registerRecords>AccumulationRegister.КЛ_РегНакопЛимитОстаток</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="ba4ac3ad-527a-474c-b4bc-49b1eabf1721">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d7660173-2e85-4afb-907f-0eb34a8243a5">
+    <name>Лимит</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лимит</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e457ad07-0f19-4bfc-a61c-dec1a112e0af">
+    <name>Активно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активно</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="86a583f0-5512-4222-9bd0-3127b04c3f93">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>

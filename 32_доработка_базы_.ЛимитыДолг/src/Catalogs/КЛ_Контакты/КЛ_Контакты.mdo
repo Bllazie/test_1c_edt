@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b59b5fc-b00d-4920-aea8-84ba9779d55a">
+  <producedTypes>
+    <objectType typeId="49446768-953c-48aa-aa42-bfe128cd4b66" valueTypeId="15110aac-e2c0-4f66-b30a-fdedb5591910"/>
+    <refType typeId="d75598b4-56d9-4dab-946d-d5ce2c675abd" valueTypeId="e57b03f3-02b0-44cb-81d6-33954433397a"/>
+    <selectionType typeId="b67933b2-232f-4d0e-ad96-dcdba188daec" valueTypeId="5b355941-2a02-41b0-a193-9f4b4c6df1d4"/>
+    <listType typeId="8c7c01fc-bcc5-4f11-b66e-e049725ff868" valueTypeId="fdefe54b-5ecf-4be5-9913-a5a9de5d9674"/>
+    <managerType typeId="c1eec4f0-a710-477c-bcea-5a42af62d08e" valueTypeId="939b3378-36d8-42b8-b54f-29fb1921b950"/>
+  </producedTypes>
+  <name>КЛ_Контакты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контакты (Лимиты Долг)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КЛ_Контакты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.КЛ_Контакты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="0cf01d13-3586-436f-8dea-92879d28060f">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>18</length>
+      </stringQualifiers>
+    </type>
+    <mask>+7 (999) 999-99-99</mask>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4447fdbe-50f3-4ff5-8aa9-7b6e912b64c3">
+    <name>Компания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компания</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

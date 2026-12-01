@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8acc9a8d-9d91-4307-86d1-c18c3a878017" extendedConfigurationObject="770b1bab-409e-478b-8b55-c22969672e0e">
+  <producedTypes>
+    <objectType typeId="c75ad213-08ea-4d4d-a5a7-a9587d1f6ad8" valueTypeId="c5942909-3e44-46cc-8fb5-a0db2a5af1bb"/>
+    <refType typeId="e77167ee-42a3-410a-a774-b7f10a814650" valueTypeId="b3d432d3-81be-45a4-8d10-0911fc484ac2"/>
+    <selectionType typeId="20db8936-5883-40de-aad5-56c9dffaa963" valueTypeId="33be9051-24e3-47d3-b347-611cd40802c3"/>
+    <listType typeId="72849a78-84e5-4098-8290-96e22dce50d1" valueTypeId="8a39d042-7199-42d3-aed5-6ccec5e34dd6"/>
+    <managerType typeId="e86b5fef-9b75-40f8-b204-ab8302982a03" valueTypeId="c278e59d-4e9a-454b-81b6-40620cccb197"/>
+  </producedTypes>
+  <name>ВидыСделокСКлиентами</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="09a5fe8a-c5ef-4089-bd6c-d903a7b8ea0f">
+  <producedTypes>
+    <refType typeId="e21a40d4-893f-47e0-af8e-bbf143eb0fea" valueTypeId="1d265d94-f1e5-44ab-a03f-bec1e4a9abe6"/>
+    <listType typeId="32eebcf0-fe78-46b9-abca-b69ca933835a" valueTypeId="8ec25c1c-f427-478d-8119-8f54b3eccd6f"/>
+    <managerType typeId="1001da33-61b4-42e2-a44b-0371aef718de" valueTypeId="dfa19681-d7ec-45ce-aec6-62a06a1d139c"/>
+  </producedTypes>
+  <name>КаналыПолученияКоммерческихПредложений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каналы получения коммерческих предложений</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="3c283c4b-0a59-4a39-855f-a7e0a9620cee">
+    <name>БизнесСеть</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бизнес сеть</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9961c575-1f83-4278-be77-e89bc878e785">
+    <name>Бидзаар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бидзаар</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="19e10c4f-f77d-48d5-a08c-1c180a726a28">
+    <name>ЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>ЭДО</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4211e550-41b4-4312-8cf3-cc31e5ae3dc1">
+    <name>Иное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Иное</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
